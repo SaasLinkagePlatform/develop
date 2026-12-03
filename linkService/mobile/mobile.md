@@ -112,7 +112,7 @@ https://지정한 redirect_uri?code=코드값&state=요청 시 전달한 값
 | id_token      | string  | 로그아웃 시 사용            | -      |
 | scope         | string  | `openid`             | 고정값    |
 | token_type    | string  | `Bearer`             | 고정값    |
-| expires_in    | Integer | Access Token 유효기간(초) | `3000` |
+| expires_in    | Integer | Access Token 유효기간(초) | `3600` |
 
 ##### 사후 처리
 
@@ -171,7 +171,7 @@ https://지정한 redirect_uri?code=코드값&state=요청 시 전달한 값
 | id_token      | string  | 로그아웃 시 사용                   | -      |
 | scope         | string  | `openid`로 고정                | 고정값    |
 | token_type    | string  | `Bearer`로 고정                | 고정값    |
-| expires_in    | Integer | 3000 (Access Token 유효기간(s)) | -      |
+| expires_in    | Integer | 3600 (Access Token 유효기간(s)) | -      |
 
 ##### 사후 처리
 
