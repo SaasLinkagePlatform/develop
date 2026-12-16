@@ -7,7 +7,7 @@ EPKI 인증서를 통해 로그인을 할 수 있도록 인증서 검증을 연�
 
 EPKI 연계 로그인은 OAuth 2.0 프로토콜을 통해 서비스되고 있습니다.
 
-- 개발 서버: `https://saas.go.kr/epki-stg`
+- 개발 서버: `https://saas.go.kr/stg/epki`
 - 운영 서버: `https://saas.go.kr/epki`
 
 
