@@ -217,7 +217,7 @@ curl -X GET "https://saas.go.kr/epki/userinfo" \
 | --- | --- | --- | --- |
 | cn | string | 사용자 식별값 | - |
 | name | string | 사용자 이름 | - |
-| instCode | string | 사용자가 속한 조직의 기관코드 | 인증서 발급 당시의 조직 기관 코드 |
+| instCode | string | 인증서 발급 당시의 기관코드 | - |
 
 ```text
 * 현재는 인증서 사용자의 인증서 발급 당시 기관코드를 전달해주고 있으나,

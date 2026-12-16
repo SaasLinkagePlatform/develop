@@ -217,7 +217,7 @@ curl -X GET "https://saas.go.kr/gpki/userinfo" \
 | --- | --- | --- |
 | cn | string | 사용자 식별값 |
 | name | string | 사용자 이름 |
-| instCode | string | 사용자가 속한 조직의 기관코드 |
+| instCode | string | 사용자가 속한 부서코드 |
 
 ##### 응답 예시
 

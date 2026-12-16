@@ -101,7 +101,7 @@ GET https://saas.go.kr/api/gscs/get-allcdspcs
     ],
     [
       "외국명",
-      "foreignname"
+      "forignname"
     ],
     [
       "국가자격면허",

@@ -96,7 +96,7 @@ GET https://saas.go.kr/api/ldls/userinfo
 | empName | string | 직원 이름 | - |
 | position | string \| null | 직위 | - |
 | grade | string \| null | 직급 | - |
-| email | string \| null | 이메일 | - |
+| eml | string \| null | 이메일 | - |
 | mbtlnum | string \| null | 휴대전화번호 | - |
 
 #### 나. 식별값(CN)으로 사용자 정보 조회
@@ -128,7 +128,7 @@ GET https://saas.go.kr/api/ldls/profile
 | empName | string | 직원 이름 | - |
 | position | string \| null | 직위 | - |
 | grade | string \| null | 직급 | - |
-| email | string \| null | 이메일 | - |
+| eml | string \| null | 이메일 | - |
 | mbtlnum | string \| null | 휴대전화번호 | - |
 
 ##### 응답 예시
