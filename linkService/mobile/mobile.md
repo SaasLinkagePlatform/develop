@@ -52,13 +52,17 @@
 | scope                 | string | openid           | 고정값                                   |
 | client_id             | string | 지정한 client_id    | 연계서비스 ID (ex: `LKSV2099010119000196`) |
 | redirect_uri          | string | 지정한 redirect_uri | ex) `http://testsaas.com/oauth/callback` |
-| state                 | string | 랜덤 문자열           | -                                     |
-| nonce                 | string | 랜덤 문자열           | -                                     |
+| state                 | string | 랜덤 문자열           | 선택(권장) 응답의 `state`가 보낸 값과 같은지 확인 |
+| nonce                 | string | 랜덤 문자열           | 선택(권장) `id_token`의 `nonce`가 보낸 값과 같은지 확인 |
 | code_challenge        | string | `code_verifier`로 만든 값 | 선택. 아래 "PKCE 사용 방법" 참고 |
 | code_challenge_method | string | S256             | 선택. `code_challenge` 사용 시 고정값        |
 
 - `redirect_uri`는 통합관리포털에서 이용 신청 시 입력하며, 이후 운영 메뉴(`운영관리 > 연계서비스`)에서 수정 및 추가할 수 있습니다.
 - Web to App 을 위해 별도 파라미터를 추가할 필요는 없습니다.
+- `code_challenge`(PKCE)는 이 로그인 방식에서 선택입니다. 다만 짝을 맞춰야 합니다.
+    - 인가 코드 요청에 `code_challenge`를 보냈으면, 토큰 요청에 `code_verifier`를 반드시 보내야 합니다.
+    - 인가 코드 요청에 `code_challenge`를 보내지 않았으면, 토큰 요청에도 `code_verifier`를 보내지 않습니다.
+- [App to App](#5-app-to-app) 은 PKCE가 필수입니다. `/mobile/authorize` 요청에 `code_challenge`가 없으면 오류가 발생합니다.
 
 ##### PKCE 사용 방법
 
